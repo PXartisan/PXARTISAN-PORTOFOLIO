@@ -267,7 +267,7 @@ A cinematic journey through movement, music, and perspective. The edit follows a
 
 <p align="center">
   <a href="https://youtu.be/sFkb-5ZJNCk">
-    <img src="https://img.youtube.com/vi/sFkb-5ZJNCk/mqdefault.jpg" width="300" style="border-radius:14px; box-shadow:0 4px 14px rgba(0,0,0,0.25);" alt="Coco Mademoiselle Luxury Fragrance Product Animation"/>
+    <img src="coco-mademoiselle.png.png" width="300" style="border-radius:14px; box-shadow:0 4px 14px rgba(0,0,0,0.25);" alt="Coco Mademoiselle Luxury Fragrance Product Animation"/>
   </a>
 </p>
 
