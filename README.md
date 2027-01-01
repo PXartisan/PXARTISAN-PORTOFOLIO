@@ -275,15 +275,26 @@ A cinematic journey through movement, music, and perspective. The edit follows a
 
 ---
 
-### New Video Title
+### Incubating an autonomous economy
+
+In this 30-second clip from the Agentic podcast, host George Bandarian (General Partner at [Untapped Ventures](https://www.linkedin.com/company/untappedventures/)) shares his plan to incubate one Autonomous Economy AI company this year—and the kind of technical founder and sharp idea he's looking to back.
 
 <p align="center">
   <a href="https://youtu.be/Tc7hFnEVMgI">
-    <img src="https://img.youtube.com/vi/Tc7hFnEVMgI/maxresdefault.jpg" width="300" style="border-radius:14px; box-shadow:0 4px 14px rgba(0,0,0,0.25);" alt="New Video Title"/>
+    <img src="https://img.youtube.com/vi/Tc7hFnEVMgI/maxresdefault.jpg" width="300" style="border-radius:14px; box-shadow:0 4px 14px rgba(0,0,0,0.25);" alt="Incubating an autonomous economy"/>
   </a>
 </p>
 
 **▶️ [Watch on YouTube](https://youtu.be/Tc7hFnEVMgI)**
+
+**Credits & Links**
+
+* Podcast: Agentic Podcast
+* Host: [George Bandarian](https://www.linkedin.com/in/georgebandarian/)
+* Firm: [Untapped Ventures](https://www.linkedin.com/company/untappedventures/)
+* Full episode: [The Q4 2026 State of AI: What Founders Should Build and Where Investors Should Look](http://www.youtube.com/watch?v=PtOmyjlCaEE)
+
+Clipped and edited by pxartisan.
 
 ---
 
