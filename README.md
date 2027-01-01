@@ -294,7 +294,7 @@ In this 30-second clip from the Agentic podcast, host George Bandarian (General 
 * Firm: [Untapped Ventures](https://www.linkedin.com/company/untappedventures/)
 * Full episode: [The Q4 2026 State of AI: What Founders Should Build and Where Investors Should Look](http://www.youtube.com/watch?v=PtOmyjlCaEE)
 
-Clipped and edited by pxartisan.
+Part of a clipping campaign for Untapped Ventures. Clipped and edited by pxartisan.
 
 ---
 
